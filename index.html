@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ardh Sainik Canteen | अर्ध सैनिक कैंटीन</title>
+<meta name="description" content="Ardh Sainik Canteen, Mahuatika Block Road Chauraha. Ghar baithe saman mangaye, WhatsApp par order karein.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brandbox">
+    <img src="logo.png" alt="Logo" class="logo" onerror="this.style.display='none'">
+    <div class="brand"><strong id="storeName"></strong><span id="status" class="badge"></span></div>
+  </div>
+  <div class="actions">
+    <button id="lang" class="ghost" aria-label="Language">EN</button>
+    <button id="cartBtn" class="cartbtn"><span data-i="cart"></span> <b id="count">0</b></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1 data-i="tagline"></h1>
+    <p id="timing"></p>
+    <div class="row">
+      <a id="callLink" class="btn" data-i="call" href="#"></a>
+      <a id="mapLink" class="btn alt" data-i="map" href="#" target="_blank" rel="noopener"></a>
+    </div>
+  </section>
+<section id="trust" class="trust" aria-label="Why us"></section>
+  <section class="shop">
+    <div class="searchrow">
+      <input id="search" type="search" data-ip="search" autocomplete="off">
+      <button id="mic" class="micbtn" aria-label="Voice search">🎤</button>
+    </div>
+    <nav id="chips" class="chips" aria-label="Categories"></nav>
+    <div id="grid" class="grid"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="fgrid">
+    <div>
+      <h3 id="fName"></h3>
+      <p id="footAddr"></p>
+      <p id="footPhone"></p>
+    </div>
+    <div>
+      <h3 data-i="timing"></h3>
+      <p id="footTime"></p>
+    </div>
+    <div>
+      <a id="footCall" class="btn" data-i="call" href="#"></a>
+      <a id="footWa" class="btn alt" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+  <p class="fnote" data-i="foot"></p>
+  <button id="ownerBtn" class="ownerlink">Owner</button>
+</footer>
+
+<div id="overlay" class="overlay"></div>
+<aside id="drawer" class="drawer" aria-label="Cart">
+  <div class="dhead"><h2 data-i="cart"></h2><button id="closeCart" class="ghost" aria-label="Close">✕</button></div>
+  <div id="items" class="items"></div>
+  <div class="total"><span data-i="total"></span><b id="total">₹0</b></div>
+  <div class="form">
+    <input id="cName" data-ip="name" autocomplete="name">
+    <textarea id="cAddr" rows="2" data-ip="addr"></textarea>
+    <select id="cPay"></select>
+    <button id="sendOrder" class="btn wide" data-i="send"></button>
+  </div>
+</aside>
+
+<div id="ownerModal" class="modal" hidden>
+  <div class="mbox">
+    <div class="dhead"><h2>Owner: naya saman jodo</h2><button id="ownerClose" class="ghost" aria-label="Close">✕</button></div>
+    <div class="form">
+      <input id="oEn" placeholder="English naam (Sugar)">
+      <input id="oHi" placeholder="हिंदी नाम (चीनी)">
+      <input id="oEmoji" placeholder="Emoji (🍬)" maxlength="4">
+      <select id="oCat"></select>
+      <select id="oUnit"><option value="kg">Kilo wala saman (kg)</option><option value="pc">Packet / piece wala</option></select>
+      <input id="oPrice" type="number" min="1" placeholder="MRP ₹ (1 kg ka ya 1 piece ka)">
+            <input id="oOff" type="number" min="0" max="90" placeholder="Discount % (khali chhodo to koi chhoot nahi)">
+      <input id="oStock" type="number" min="0" placeholder="Stock (kilo wale me kilo, piece wale me ginti)">
+      <input id="oImg" placeholder="Photo ka path, optional (images/sugar.jpg)">
+      <button id="oSave" class="btn wide">Save karo</button>
+      <textarea id="oCode" rows="4" readonly></textarea>
+      <button id="oClear" class="ghost">Jode hue saman hatao</button>
+    </div>
+  </div>
+</div>
+<button id="cartBar" class="cartbar" hidden></button>
+<div id="toast" class="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
